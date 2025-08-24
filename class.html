@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>class</title>
+</head>
+<body>
+    <h1>classes in JS</h1>
+    <p id="std1"></p>
+    <p id="std2"></p>
+    <script>
+        class student{
+            constructor(name, year){
+                this.name=name;
+                this.year=year;
+            }
+            age(){
+                let date=new Date();
+                return date.getFullYear()-this.year;
+
+            }
+        }
+        std1=new student("mahi", 2013);
+        document.getElementById("std1").innerHTML="my name is " + std1.name +". im born in "+ std1.year +" and my age is "+std1.age();
+        std2 = new student("manvi", 2017);
+            document.getElementById("std2").innerHTML = "my name is " + std2.name + ". im born in " + std2.year + " and my age is " + std2.age();
+    </script>
+
+</body>
+</html>
